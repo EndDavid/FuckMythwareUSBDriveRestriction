@@ -1,0 +1,2 @@
+# FuckMythwareUSBDriveRestriction
+解除极域课堂管理系统软件的U盘插入限制
